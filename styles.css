@@ -176,6 +176,10 @@ a:hover {
   color: var(--accent);
 }
 
+.nowrap {
+  white-space: nowrap;
+}
+
 h1 {
   margin: 0 0 16px;
   font-size: clamp(2rem, 4.2vw, 2.9rem);
