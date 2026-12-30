@@ -1,171 +1,321 @@
 <!DOCTYPE html>
-<html lang="en-US">
+<html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Free Financial &amp; Planning Calculators (2026–2027) | Sam's Data Tools</title>
-<meta name="description" content="Free, no-sign-up financial calculators for 2027: dividend income, debt payoff (snowball vs avalanche), freelancer tax, and Korea salary take-home &amp; 3.3% tax. Runs in your browser.">
-<link rel="canonical" href="https://angelhyun.github.io/">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sam’s Data (@angelhyun) — 무료 계산기·템플릿·블로그 링크 모음</title>
+<meta name="description" content="토스 무료 앱 4종(2027 월급·프리랜서·빚 상환·큰글씨 음력기념일), 크몽·크티 실전 템플릿, Sam’s Data·에코스탁 블로그, 추천템을 한 장에 모은 @angelhyun 링크 허브.">
+<link rel="canonical" href="https://angelhyun.github.io/links/">
 <meta name="robots" content="index, follow">
+<meta name="theme-color" content="#eef5f1">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Sam's Data Tools">
-<meta property="og:title" content="Free Financial &amp; Planning Calculators (2026–2027)">
-<meta property="og:description" content="Free, browser-based calculators for dividends, debt payoff, freelancer tax and Korea payroll tax. No sign-up. No data collected.">
-<meta property="og:url" content="https://angelhyun.github.io/">
-<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Sam’s Data">
+<meta property="og:title" content="Sam’s Data (@angelhyun) — 무료 계산기·템플릿·블로그 링크 모음">
+<meta property="og:description" content="무료 계산기 4종, 실전 템플릿, 블로그, 추천템을 한 장에. @angelhyun 공식 링크 허브.">
+<meta property="og:url" content="https://angelhyun.github.io/links/">
+<meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Free Financial &amp; Planning Calculators (2026–2027)">
-<meta name="twitter:description" content="Free, browser-based calculators for dividends, debt payoff, freelancer tax and Korea payroll tax.">
-<link rel="stylesheet" href="/styles.css">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "Sam's Data Tools",
-  "url": "https://angelhyun.github.io/",
-  "description": "Free financial and planning calculators for 2026–2027: dividend income, debt payoff, freelancer tax and Korea salary tax.",
-  "inLanguage": "en-US"
+<meta name="twitter:title" content="Sam’s Data (@angelhyun) — 링크 모음">
+<meta name="twitter:description" content="무료 계산기 4종, 실전 템플릿, 블로그, 추천템을 한 장에.">
+<style>
+:root{
+  --bg:#eef5f1;
+  --card:#ffffff;
+  --ink:#16241e;
+  --muted:#566a60;
+  --line:#dfeae4;
+  --line-hover:#b7d9ca;
+  --accent:#0c7d5f;
+  --accent-deep:#0a6a51;
+  --soft-mint:#e2f4ec;
+  --soft-amber:#fff2df;
+  --soft-blue:#e8f1ff;
+  --soft-rose:#ffecef;
+  --radius:16px;
+  --shadow:0 1px 2px rgba(16,40,30,.05), 0 8px 18px -12px rgba(16,40,30,.25);
 }
-</script>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  color:var(--ink);
+  background:
+    radial-gradient(120% 60% at 50% 0%, #f8fcfa 0%, rgba(248,252,250,0) 60%),
+    linear-gradient(180deg,#eef6f2 0%,#edf4f0 50%,#f3f4f1 100%);
+  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic","Segoe UI",Roboto,sans-serif;
+  font-size:15px;
+  line-height:1.5;
+  -webkit-tap-highlight-color:rgba(12,125,95,.08);
+}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:480px;margin:0 auto;padding:26px 16px 34px}
+
+/* ---------- header ---------- */
+.hero{text-align:center;padding:6px 0 2px}
+.avatar{
+  width:66px;height:66px;margin:0 auto 12px;border-radius:50%;
+  display:grid;place-items:center;
+  background:linear-gradient(140deg,#17b085 0%,#0c7d5f 55%,#0a5a47 100%);
+  color:#fff;font-size:28px;font-weight:800;letter-spacing:-.02em;
+  box-shadow:0 0 0 4px rgba(255,255,255,.85), 0 12px 22px -12px rgba(10,90,71,.75);
+}
+.hero h1{margin:0;font-size:24px;font-weight:800;letter-spacing:-.02em;line-height:1.25}
+.handle{
+  display:inline-block;margin:6px 0 0;padding:2px 10px;border-radius:999px;
+  background:#ffffff;border:1px solid var(--line);
+  font-size:12.5px;font-weight:700;color:var(--accent-deep);letter-spacing:0;
+}
+.bio{margin:10px 0 0;font-size:14px;color:var(--muted);word-break:keep-all}
+.mini{display:flex;justify-content:center;gap:8px;margin:16px 0 0;flex-wrap:wrap}
+.mini a{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:40px;padding:0 16px;border-radius:999px;
+  background:#fff;border:1px solid var(--line);
+  font-size:13px;font-weight:700;color:var(--ink);
+  box-shadow:0 1px 2px rgba(16,40,30,.05);
+  transition:border-color .15s ease, color .15s ease, transform .1s ease;
+}
+.mini a:active{transform:scale(.97)}
+.mini a:hover{border-color:var(--line-hover);color:var(--accent-deep)}
+
+/* ---------- sections ---------- */
+.sec{margin-top:26px}
+.sec h2{
+  display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;
+  margin:0 2px 10px;font-size:16px;font-weight:800;letter-spacing:-.01em;line-height:1.3;
+}
+.sec h2 .sub{font-size:12px;font-weight:600;color:var(--muted)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+
+/* ---------- cards ---------- */
+.card{
+  position:relative;display:flex;flex-direction:column;gap:5px;
+  min-height:128px;padding:13px 12px 12px;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  transition:transform .12s ease, border-color .15s ease, box-shadow .15s ease;
+}
+.card:active{transform:scale(.975)}
+.card:hover{border-color:var(--line-hover);box-shadow:0 1px 2px rgba(16,40,30,.05), 0 12px 22px -12px rgba(16,40,30,.32)}
+.card .ic{
+  width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+  font-size:20px;line-height:1;background:var(--soft-mint);flex:0 0 auto;
+}
+.card .go{position:absolute;top:14px;right:12px;font-size:12px;font-weight:700;color:#a3b8ae}
+.card .t{font-size:14.5px;font-weight:800;line-height:1.32;letter-spacing:-.015em;word-break:keep-all}
+.card .d{font-size:12px;line-height:1.45;color:var(--muted);word-break:keep-all}
+.card .meta{margin-top:auto;padding-top:6px;display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+.card .badge{
+  display:inline-flex;align-items:center;padding:2px 8px;border-radius:999px;
+  background:#f3f8f5;border:1px solid #e3eee8;
+  font-size:11px;font-weight:700;color:var(--accent-deep);white-space:nowrap;
+}
+.card .badge.warm{background:#fff6e9;border-color:#f6e3c6;color:#9a5a06}
+.card .badge.blue{background:#eef4ff;border-color:#d9e5fb;color:#2a5aa8}
+.card .badge.rose{background:#fff1f3;border-color:#f8d9de;color:#a63a4c}
+
+/* tinted icon backgrounds per section */
+.sec-apps .ic{background:var(--soft-mint)}
+.sec-shop .ic{background:var(--soft-amber)}
+.sec-blog .ic{background:var(--soft-blue)}
+.sec-pick .ic{background:var(--soft-rose)}
+
+/* wide single card */
+.card.wide{
+  grid-column:1 / -1;flex-direction:row;align-items:center;gap:12px;
+  min-height:0;padding:13px 14px;
+}
+.card.wide .txt{display:flex;flex-direction:column;gap:4px;min-width:0;flex:1}
+.card.wide .meta{padding-top:2px}
+
+.hint{
+  display:flex;gap:6px;margin:9px 3px 0;font-size:11.5px;line-height:1.5;color:var(--muted);word-break:keep-all;
+}
+
+/* ---------- contact ---------- */
+.cta{
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  min-height:54px;padding:14px 16px;border-radius:var(--radius);
+  background:linear-gradient(135deg,#12a07a 0%,#0c7d5f 100%);
+  color:#fff;font-size:15.5px;font-weight:800;letter-spacing:-.01em;
+  box-shadow:0 12px 22px -12px rgba(12,125,95,.75);
+  transition:transform .12s ease, filter .15s ease;
+}
+.cta:active{transform:scale(.985)}
+.cta:hover{filter:brightness(1.03)}
+.cta-sub{margin:8px 0 0;text-align:center;font-size:11.5px;color:var(--muted);word-break:keep-all}
+
+/* ---------- footer ---------- */
+footer{margin-top:28px}
+.disc{
+  background:#ffffff;border:1px solid var(--line);border-radius:14px;
+  padding:12px 14px;font-size:11.5px;line-height:1.6;color:#5f7369;
+}
+.disc p{margin:0}
+.disc p + p{margin-top:6px}
+.copy{margin:14px 0 0;text-align:center;font-size:11px;color:#8a9b93;letter-spacing:.01em}
+
+@media (max-width:340px){
+  .grid{grid-template-columns:1fr}
+  .card{min-height:0}
+  .card.wide{grid-column:auto}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important}
+}
+</style>
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="container header-inner">
-    <a class="brand" href="/">Sam's Data <span class="brand-tag">Free Tools</span></a>
-    <nav class="site-nav" aria-label="Primary">
-      <a href="#calculators">Calculators</a>
-      <a href="/about.html">About</a>
-      <a href="/privacy.html">Privacy</a>
-      <a href="/disclaimer.html">Disclaimer</a>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="avatar" aria-hidden="true">S</div>
+    <h1>Sam’s Data</h1>
+    <p class="handle">@angelhyun</p>
+    <p class="bio">일상 돈·육아·무료 계산기·실전 도구 모음</p>
+    <nav class="mini" aria-label="바로가기">
+      <a href="https://www.threads.com/@angelhyun" target="_blank" rel="noopener">Threads</a>
+      <a href="https://angelhyun.tistory.com" target="_blank" rel="noopener">Blog</a>
+      <a href="#contact">문의</a>
     </nav>
-  </div>
-</header>
+  </header>
 
-<main id="main">
-  <section class="hero">
-    <div class="container">
-      <p class="eyebrow">Free · No sign-up · Runs in your browser</p>
-      <h1>Free Financial &amp; Planning Calculators <span class="nowrap">(2026–2027)</span></h1>
-      <p class="lede">Simple, privacy-friendly calculators for dividends, debt payoff, freelancer tax and Korea payroll tax. No accounts, no email, no tracking — everything you type stays on your device.</p>
-      <ul class="chips" aria-label="Highlights">
-        <li class="chip">100% client-side</li>
-        <li class="chip">English &amp; 한국어</li>
-        <li class="chip">No sign-up</li>
-        <li class="chip">Works on mobile</li>
-      </ul>
+  <main>
+
+    <section class="sec sec-apps" aria-labelledby="sec-apps">
+      <h2 id="sec-apps">📱 토스 무료 앱 <span class="sub">출시 4종</span></h2>
+      <div class="grid">
+        <a class="card" href="intoss://samsdata-salary-2027">
+          <span class="ic" aria-hidden="true">🧾</span>
+          <span class="go" aria-hidden="true">↗</span>
+          <span class="t">2027 월급 계산기</span>
+          <span class="d">실수령액·연말정산·고정비 누수까지 한 번에</span>
+          <span class="meta"><span class="badge">무료 · 토스 앱</span></span>
+        </a>
+        <a class="card" href="intoss://samsdata-freelancer-33">
+          <span class="ic" aria-hidden="true">💼</span>
+          <span class="go" aria-hidden="true">↗</span>
+          <span class="t">프리랜서 계산기</span>
+          <span class="d">3.3% 원천징수부터 실수령 시급까지</span>
+          <span class="meta"><span class="badge">무료 · 토스 앱</span></span>
+        </a>
+        <a class="card" href="intoss://samsdata-debt-payoff">
+          <span class="ic" aria-hidden="true">💳</span>
+          <span class="go" aria-hidden="true">↗</span>
+          <span class="t">빚 상환 계산기</span>
+          <span class="d">눈덩이 vs 눈사태, 완납 기간·총이자 비교</span>
+          <span class="meta"><span class="badge">무료 · 토스 앱</span></span>
+        </a>
+        <a class="card" href="intoss://samsdata-lunar-family">
+          <span class="ic" aria-hidden="true">🌙</span>
+          <span class="go" aria-hidden="true">↗</span>
+          <span class="t">큰글씨 음력기념일</span>
+          <span class="d">가족 생신·기일 음력 D-day, 큰 글씨로</span>
+          <span class="meta"><span class="badge">무료 · 토스 앱</span></span>
+        </a>
+      </div>
+      <p class="hint"><span aria-hidden="true">💡</span><span>토스 앱이 설치된 기기에서 바로 열려요. 열리지 않으면 토스 앱 → 전체 → 미니앱에서 앱 이름을 검색해 주세요.</span></p>
+    </section>
+
+    <section class="sec sec-shop" aria-labelledby="sec-shop">
+      <h2 id="sec-shop">🛠️ 실전 템플릿·상품 <span class="sub">크몽 · 크티</span></h2>
+      <div class="grid">
+        <a class="card" href="https://kmong.com/gig/971077" target="_blank" rel="noopener">
+          <span class="ic" aria-hidden="true">🧮</span>
+          <span class="go" aria-hidden="true">↗</span>
+          <span class="t">맞춤 HTML 계산기 제작</span>
+          <span class="d">자동계산 시트 포함 · 48시간 완성</span>
+          <span class="meta"><span class="badge warm">크몽 · 39,000원~</span></span>
+        </a>
+        <a class="card" href="https://kmong.com/gig/939998" target="_blank" rel="noopener">
+          <span class="ic" aria-hidden="true">📒</span>
+          <span class="go" aria-hidden="true">↗</span>
+          <span class="t">2027 미니멀 디지털 플래너</span>
+          <span class="d">PDF 21페이지 + 연간 가계부 엑셀</span>
+          <span class="meta"><span class="badge warm">크몽 · 13,000원</span></span>
+        </a>
+        <a class="card" href="https://ctee.kr/item/store/134495" target="_blank" rel="noopener">
+          <span class="ic" aria-hidden="true">🎁</span>
+          <span class="go" aria-hidden="true">↗</span>
+          <span class="t">2027 시작 패키지</span>
+          <span class="d">플래너 + 정미년 신년 스티커 24종 합본</span>
+          <span class="meta"><span class="badge warm">크티 · 14,900원</span></span>
+        </a>
+        <a class="card" href="https://ctee.kr/item/store/133137" target="_blank" rel="noopener">
+          <span class="ic" aria-hidden="true">✅</span>
+          <span class="go" aria-hidden="true">↗</span>
+          <span class="t">연말정산·고정비 점검 미니팩</span>
+          <span class="d">10분 체크리스트 PDF + 자동 엑셀</span>
+          <span class="meta"><span class="badge warm">크티 · 1,900원</span></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="sec sec-blog" aria-labelledby="sec-blog">
+      <h2 id="sec-blog">📝 블로그</h2>
+      <div class="grid">
+        <a class="card" href="https://angelhyun.tistory.com" target="_blank" rel="noopener">
+          <span class="ic" aria-hidden="true">📊</span>
+          <span class="go" aria-hidden="true">↗</span>
+          <span class="t">Sam’s Data</span>
+          <span class="d">돈·정부지원·육아 이슈를 쉽게 정리</span>
+          <span class="meta"><span class="badge blue">angelhyun.tistory.com</span></span>
+        </a>
+        <a class="card" href="https://ecostock-kr.tistory.com" target="_blank" rel="noopener">
+          <span class="ic" aria-hidden="true">📈</span>
+          <span class="go" aria-hidden="true">↗</span>
+          <span class="t">에코스탁</span>
+          <span class="d">주식·코인·배당·경제 브리핑</span>
+          <span class="meta"><span class="badge blue">ecostock-kr.tistory.com</span></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="sec sec-pick" aria-labelledby="sec-pick">
+      <h2 id="sec-pick">🛍️ 추천템 <span class="sub">제휴 링크</span></h2>
+      <div class="grid">
+        <a class="card" href="https://link.coupang.com/a/jTb41rmzy8" target="_blank" rel="sponsored nofollow noopener">
+          <span class="ic" aria-hidden="true">🧮</span>
+          <span class="go" aria-hidden="true">↗</span>
+          <span class="t">카시오 계산기 AX-120ST</span>
+          <span class="d">사무·시험용 인기 계산기 · 로켓배송</span>
+          <span class="meta"><span class="badge rose">쿠팡 · 14,530원</span></span>
+        </a>
+        <a class="card" href="https://s.click.aliexpress.com/e/_c4awNrzQ" target="_blank" rel="sponsored nofollow noopener">
+          <span class="ic" aria-hidden="true">🧦</span>
+          <span class="go" aria-hidden="true">↗</span>
+          <span class="t">아동 미끄럼방지 양말 6켤레</span>
+          <span class="d">여우·곰 자수 · 1~3세</span>
+          <span class="meta"><span class="badge rose">알리 · ₩3,260</span></span>
+        </a>
+        <a class="card wide" href="https://s.click.aliexpress.com/e/_c45er1o8" target="_blank" rel="sponsored nofollow noopener">
+          <span class="ic" aria-hidden="true">📱</span>
+          <span class="txt">
+            <span class="t">갤럭시 사생활 보호 필름 3매</span>
+            <span class="d">S21~S26 Ultra·Z 시리즈 · 3매</span>
+            <span class="meta"><span class="badge rose">알리 · 2,240원</span></span>
+          </span>
+        </a>
+      </div>
+      <p class="hint"><span aria-hidden="true">💡</span><span>가격·재고·할인은 수시로 바뀔 수 있어요. 아래 제휴 고지를 확인해 주세요.</span></p>
+    </section>
+
+    <section class="sec" id="contact" aria-labelledby="sec-contact">
+      <h2 id="sec-contact">📩 협업·비즈니스 문의</h2>
+      <a class="cta" href="mailto:4rangheyo@gmail.com">✉️ 메일로 문의하기</a>
+      <p class="cta-sub">협업·제휴·맞춤 계산기 제작 문의 · 4rangheyo@gmail.com</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="disc">
+      <p>이 페이지의 쿠팡 파트너스 링크를 통한 구매 시 일정액의 수수료를 제공받습니다.</p>
+      <p>이 페이지의 알리익스프레스 어필리에이트 링크를 통한 구매 시 일정액의 수수료를 제공받습니다.</p>
     </div>
-  </section>
+    <p class="copy">© 2026 Sam’s Data · @angelhyun</p>
+  </footer>
 
-  <section class="section" id="calculators" aria-labelledby="global-title">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <h2 id="global-title">Featured for the US &amp; Global</h2>
-          <p>Our most widely used tools for US and international readers. Free to use, no account required.</p>
-        </div>
-        <span class="badge">US / Global</span>
-      </div>
-      <div class="cards">
-        <article class="card">
-          <div class="card-top">
-            <span class="tag">Dividends</span>
-            <span class="card-meta">Free · No sign-up</span>
-          </div>
-          <h3>Dividend Calculator 2027</h3>
-          <p>Work out how much you need invested — and how long it will take — to earn a target monthly income from dividends, after tax. Includes a year-by-year projection and 5- and 10-year milestones.</p>
-          <div class="actions">
-            <a class="btn btn-primary" href="https://angelhyun.github.io/dividend-calculator-2027/">Open the free calculator <span aria-hidden="true">→</span></a>
-          </div>
-          <p class="companion">Optional paid companion: <a href="https://ranghey.gumroad.com/l/2027-dividend-portfolio-tracker" rel="noopener">2027 Dividend &amp; Stock Portfolio Tracker</a> ($12 on Gumroad). The calculator is free and needs no purchase.</p>
-        </article>
-
-        <article class="card">
-          <div class="card-top">
-            <span class="tag">Debt payoff</span>
-            <span class="card-meta">Free · EN / 한국어</span>
-          </div>
-          <h3>Debt Payoff Calculator 2027</h3>
-          <p>Compare Snowball and Avalanche side by side: your debt-free date, interest saved, months saved, and your projected net worth at payoff and five years out.</p>
-          <div class="actions">
-            <a class="btn btn-primary" href="https://angelhyun.github.io/debt-payoff-calculator-2027/">Open the free calculator <span aria-hidden="true">→</span></a>
-          </div>
-          <p class="companion">Optional paid companion: <a href="https://ranghey.gumroad.com/l/2027-debt-payoff-net-worth-tracker" rel="noopener">2027 Debt Payoff &amp; Net Worth Tracker</a> ($12 on Gumroad). The calculator is free and needs no purchase.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" aria-labelledby="korea-title">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <h2 id="korea-title">Korea Tax Calculators</h2>
-          <p>Tools built around Korean payroll and freelancer tax rules. Figures are estimates based on 2027 rules and are not tax advice.</p>
-        </div>
-        <span class="badge badge-kr">Korea-specific</span>
-      </div>
-      <div class="cards">
-        <article class="card">
-          <div class="card-top">
-            <span class="tag tag-kr">Korea · 한국어</span>
-            <span class="card-meta">Free · Korean interface</span>
-          </div>
-          <h3>Salary Tax Calculator (KR)</h3>
-          <p>Enter a pre-tax salary to estimate your 2027 monthly take-home pay after the four major insurances and income tax, year-end settlement credits or refunds, and fixed-cost leaks. The interface is in Korean.</p>
-          <div class="actions">
-            <a class="btn btn-primary" href="https://angelhyun.github.io/salary-tax-calculator-2027/">Open the free calculator <span aria-hidden="true">→</span></a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card-top">
-            <span class="tag tag-kr">Korea 3.3% · US option</span>
-            <span class="card-meta">Free · EN / 한국어</span>
-          </div>
-          <h3>Freelancer 3.3% Tax Calculator (KR)</h3>
-          <p>Estimate Korea's 3.3% withholding and May comprehensive income tax, your true after-tax hourly rate, and the rate you need to reach a target net income. The same tool also includes a US self-employment tax mode.</p>
-          <div class="actions">
-            <a class="btn btn-primary" href="https://angelhyun.github.io/freelancer-tax-calculator-2027/">Open the free calculator <span aria-hidden="true">→</span></a>
-          </div>
-          <p class="companion">Optional paid companion: <a href="https://ranghey.gumroad.com/l/2027-freelancer-business-hub" rel="noopener">2027 Side-Hustle &amp; Freelancer Business Hub</a> ($12 on Gumroad). The calculator is free and needs no purchase.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" aria-labelledby="trust-title">
-    <div class="container">
-      <h2 id="trust-title" class="section-title">Why these tools are free</h2>
-      <div class="trust-grid">
-        <div class="trust-item">
-          <h3>No sign-up, no email</h3>
-          <p>Open a calculator and use it. There is no account, no trial and no paywall.</p>
-        </div>
-        <div class="trust-item">
-          <h3>Calculations stay on your device</h3>
-          <p>Every number is processed in your browser with JavaScript. Inputs are never sent to a server. See our <a href="/privacy.html">privacy policy</a>.</p>
-        </div>
-        <div class="trust-item">
-          <h3>Honest estimates, not advice</h3>
-          <p>Results are simplified projections for planning and education. They are not financial or tax advice — read the <a href="/disclaimer.html">disclaimer</a>.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer class="site-footer">
-  <div class="container">
-    <nav class="footer-links" aria-label="Footer">
-      <a href="/about.html">About</a>
-      <a href="/privacy.html">Privacy</a>
-      <a href="/disclaimer.html">Disclaimer</a>
-      <a href="/sitemap.xml">Sitemap</a>
-    </nav>
-    <p class="footer-more">More from Sam's Data: <a href="https://angelhyun.tistory.com/" rel="noopener">Sam's Data</a> — a Korean personal-finance &amp; tax blog · <a href="https://ecostock-kr.tistory.com/" rel="noopener">EcoStock</a> — a Korean investing &amp; dividend blog.</p>
-    <p class="footer-copy">© 2026 Sam's Data · Free calculators for planning and education only. Last updated December 23, 2026.</p>
-  </div>
-</footer>
+</div>
 </body>
 </html>
